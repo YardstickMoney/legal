@@ -22,9 +22,9 @@ Major global accounting software providers such as Xero, Intuit and Sage rely on
 
 ## We proactively adhere to relevant compliance frameworks such as ISO 27001
 
-Through our compliance partner Vanta we stay ahead of any upcoming regulatory changes to make sure we are on top of industry best practice.
+Through our compliance partner [Vanta](https://www.vanta.com/solutions/fintech) we stay ahead of any upcoming regulatory changes to make sure we are on top of industry best practice.
 
-We have committed to ISO27001 certification so our controls are reviewed and validated by an independent auditor.
+We are [ISO 27001 certified](https://certcheck.ukas.com/certification/cd754260-8f90-561b-a44c-c81ff775c9ea), the leading international standard for information security.
 
 We comply with all [GDPR](https://gdpr-info.eu/) requirements and are registered with the ICO (Data Registration Number [ZC044635](https://ico.org.uk/ESDWebPages/Entry/ZC044635)).
 
@@ -42,7 +42,7 @@ Access to our database systems is restricted to core maintenance, support and de
 
 ## We work with leading, recognised and secure vendors.
 
-Across our tech stack and infrastructure we only partner with vendors who are world class. From cloud providers (Azure, AWS, Google), to tech (GitHub, Docker), account management and analytics (PostHog, Clerk), subscriptions (RevenueCat), investment account connections (SnapTrade), email (Loops) and everything in between.
+Across our tech stack and infrastructure we only partner with vendors who are world class. From cloud providers (Azure, AWS, Google), to tech (GitHub, Docker), account management and analytics (PostHog, Clerk) and everything in between.
 
 All our vendors are tracked through our compliance partner Vanta for ongoing monitoring.
 
@@ -54,7 +54,7 @@ We use a 3rd party account management system, Clerk, to add an additional layer 
 
 The founding team members of Yardstick have been personally regulated individuals, worked in some of the largest financial institutions globally, and built systems handling sensitive medical and financial data. We err on the side of caution by default. All members of the team have signed binding confidentiality agreements and face termination for any improper behaviour.
 
-## You remain in control. Your data is yours. We do not sell it.
+## You remain in control. Your data is yours.
 
 You have the ability to delete your account at any time. This is outlined in detail in our [Privacy Policy](privacy.md). Our [Terms of Service](terms.md) also outline how we provide our product to you. Both of these agreements make clear that your personal data is your property.
 
