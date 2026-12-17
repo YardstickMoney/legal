@@ -1,7 +1,5 @@
 # Yardstick privacy notice
 
-Last updated: November 2026
-
 We take your privacy seriously at Yardstick. The Privacy Policy below specifies how we treat your personal data, who may receive it, and some of the steps we take to protect it. For more detail on Security you can see this [here](https://yardstick.money/security).
 
 By using or accessing our Services in any manner, you acknowledge that you accept the practices and policies described below and consent to the collection and use of your information as described in this Privacy Policy.
