@@ -54,7 +54,7 @@ We use a 3rd party account management system, Clerk, to add an additional layer 
 
 The founding team members of Yardstick have been personally regulated individuals, worked in some of the largest financial institutions globally, and built systems handling sensitive medical and financial data. We err on the side of caution by default. All members of the team have signed binding confidentiality agreements and face termination for any improper behaviour.
 
-## You remain in control. Your data is yours. We do not sell it.
+## You remain in control. Your data is yours.
 
 You have the ability to delete your account at any time. This is outlined in detail in our [Privacy Policy](privacy.md). Our [Terms of Service](terms.md) also outline how we provide our product to you. Both of these agreements make clear that your personal data is your property.
 
