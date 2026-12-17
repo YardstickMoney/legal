@@ -1,7 +1,5 @@
 # Yardstick Terms of Service
 
-Last updated: December 2026
-
 These Terms of Service ("Terms") govern your access to and use of the Yardstick application, website and related services (the "Service").
 
 The Service is provided by **Yardstick Money Ltd**, a company incorporated in England and Wales (company number **16551988**), whose registered office is at **81 Rivington Street, London EC2A 3AY** ("Yardstick", "we", "us" or "our").
