@@ -1,6 +1,6 @@
 # Yardstick privacy notice
 
-We take your privacy seriously at Yardstick. The Privacy Policy below specifies how we treat your personal data, who may receive it, and some of the steps we take to protect it. For more detail on Security you can see this [here](https://yardstick.money/security).
+We take your privacy seriously at Yardstick. The Privacy Policy below specifies how we treat your personal data, who may receive it, and some of the steps we take to protect it. For more detail on Security you can see this [here](security.md).
 
 By using or accessing our Services in any manner, you acknowledge that you accept the practices and policies described below and consent to the collection and use of your information as described in this Privacy Policy.
 
@@ -157,7 +157,7 @@ Where EU GDPR applies, you can complain to a relevant EEA supervisory authority,
 
 ## 8. Security & data breaches
 
-We implement appropriate technical and organisational measures to protect your data, including encryption in transit and secure storage practices. For additional detail on our Security read more [here](https://yardstick.money/security).
+We implement appropriate technical and organisational measures to protect your data, including encryption in transit and secure storage practices. For additional detail on our Security read more [here](security.md).
 
 You are responsible for maintaining the confidentiality of your login credentials and should notify us immediately if you suspect unauthorised access.
 

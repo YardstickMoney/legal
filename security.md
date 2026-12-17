@@ -22,9 +22,9 @@ Major global accounting software providers such as Xero, Intuit and Sage rely on
 
 ## We proactively adhere to relevant compliance frameworks such as ISO 27001
 
-Through our compliance partner Vanta we stay ahead of any upcoming regulatory changes to make sure we are on top of industry best practice.
+Through our compliance partner [Vanta](https://www.vanta.com/solutions/fintech) we stay ahead of any upcoming regulatory changes to make sure we are on top of industry best practice.
 
-We have committed to ISO27001 certification so our controls are reviewed and validated by an independent auditor.
+We are [ISO 27001 certified](https://certcheck.ukas.com/certification/cd754260-8f90-561b-a44c-c81ff775c9ea), the leading international standard for information security.
 
 We comply with all [GDPR](https://gdpr-info.eu/) requirements and are registered with the ICO (Data Registration Number [ZC044635](https://ico.org.uk/ESDWebPages/Entry/ZC044635)).
 
