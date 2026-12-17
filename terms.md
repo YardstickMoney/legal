@@ -6,7 +6,7 @@ The Service is provided by **Yardstick Money Ltd**, a company incorporated in En
 
 By creating an account or using the Service, you agree to these Terms. If you do not agree to these Terms, you must not use the Service.
 
-These Terms should be read alongside our [Privacy Policy](https://yardstick.money/privacy), which explains how we collect, use and protect your personal information.
+These Terms should be read alongside our [Privacy Policy](privacy.md), which explains how we collect, use and protect your personal information.
 
 ---
 
@@ -117,7 +117,7 @@ Financial account connections may expire or require periodic reauthorisation.
 
 You may withdraw your permissions or disconnect supported financial accounts at any time through the available functionality within the Service, the relevant connectivity provider or your financial institution, as applicable.
 
-Disconnection prevents further retrieval of information through the relevant connection. Previously retrieved information will be handled in accordance with our [Privacy Policy](https://yardstick.money/privacy), your instructions and applicable law.
+Disconnection prevents further retrieval of information through the relevant connection. Previously retrieved information will be handled in accordance with our [Privacy Policy](privacy.md), your instructions and applicable law.
 
 ### 3.4 Financial Data Accuracy
 
@@ -237,7 +237,7 @@ The availability of previously entered or retrieved information following a down
 
 We do not guarantee that all Premium functionality, settings or historical information will remain available following expiry or subsequent reactivation of a subscription.
 
-Your personal information will continue to be handled in accordance with our [Privacy Policy](https://yardstick.money/privacy).
+Your personal information will continue to be handled in accordance with our [Privacy Policy](privacy.md).
 
 Nothing in this section restricts your statutory rights in relation to your personal information.
 
@@ -296,7 +296,7 @@ The Service may allow you to upload financial documents, enter information manua
 
 You retain any rights you hold in the documents and information you provide.
 
-You grant Yardstick a non-exclusive, royalty-free permission to store, reproduce, process, analyse, display and extract information from such materials to the extent necessary to provide, maintain, protect and improve the Service and for the purposes described in our [Privacy Policy](https://yardstick.money/privacy).
+You grant Yardstick a non-exclusive, royalty-free permission to store, reproduce, process, analyse, display and extract information from such materials to the extent necessary to provide, maintain, protect and improve the Service and for the purposes described in our [Privacy Policy](privacy.md).
 
 You must ensure that:
 
@@ -358,7 +358,7 @@ Automated outputs are provided for informational and educational purposes only a
 
 You should independently verify material information before relying on automated outputs.
 
-Our use of personal information in connection with automated processing and artificial intelligence is described in our [Privacy Policy](https://yardstick.money/privacy).
+Our use of personal information in connection with automated processing and artificial intelligence is described in our [Privacy Policy](privacy.md).
 
 ## 10. Intellectual Property and Data Rights
 
@@ -392,7 +392,7 @@ Where information has been effectively anonymised so that individuals are no lon
 
 As between you and Yardstick, Yardstick retains all intellectual property rights in its analytical methodologies, statistical models, benchmarking datasets and anonymised derived outputs.
 
-Where derived, de-identified or pseudonymised information remains personal data under applicable law, it will continue to be processed in accordance with our [Privacy Policy](https://yardstick.money/privacy) and applicable data protection requirements.
+Where derived, de-identified or pseudonymised information remains personal data under applicable law, it will continue to be processed in accordance with our [Privacy Policy](privacy.md) and applicable data protection requirements.
 
 We do not sell your identifiable personal financial data to third parties.
 
@@ -402,13 +402,13 @@ Nothing in these Terms limits your statutory rights in relation to your personal
 
 If you voluntarily provide feedback, suggestions, ideas or other submissions intended as feedback concerning the Service, you grant Yardstick a worldwide, perpetual, irrevocable, royalty-free, non-exclusive, transferable and sublicensable licence to use, reproduce, adapt, modify, develop and otherwise exploit such feedback for any lawful business purpose, without any obligation to compensate or attribute such feedback to you.
 
-This provision does not transfer ownership of your personal financial information or financial documents and does not permit Yardstick to process personal information inconsistently with its [Privacy Policy](https://yardstick.money/privacy) or applicable law.
+This provision does not transfer ownership of your personal financial information or financial documents and does not permit Yardstick to process personal information inconsistently with its [Privacy Policy](privacy.md) or applicable law.
 
 ## 11. Privacy and Data Protection
 
-Your personal information is processed in accordance with our [Privacy Policy](https://yardstick.money/privacy) and applicable data protection legislation, including the UK General Data Protection Regulation and the Data Protection Act 2018, as amended.
+Your personal information is processed in accordance with our [Privacy Policy](privacy.md) and applicable data protection legislation, including the UK General Data Protection Regulation and the Data Protection Act 2018, as amended.
 
-Our [Privacy Policy](https://yardstick.money/privacy) explains how we collect, use, share, retain and protect personal information and how you may exercise your data protection rights.
+Our [Privacy Policy](privacy.md) explains how we collect, use, share, retain and protect personal information and how you may exercise your data protection rights.
 
 Financial institutions, connectivity providers, app stores and other third-party service providers may process your information under their own applicable privacy policies.
 
@@ -517,7 +517,7 @@ When your Yardstick account is closed:
 - Your ability to access information stored within the Service may cease;
 - Yardstick will stop requesting financial information through your connected accounts;
 - You may need to revoke any remaining permissions directly through your financial institution or connectivity provider; and
-- Your information will be handled in accordance with our [Privacy Policy](https://yardstick.money/privacy) and applicable law.
+- Your information will be handled in accordance with our [Privacy Policy](privacy.md) and applicable law.
 
 Where Yardstick administers your subscription directly, we will prevent further subscription renewals following account closure. Where your subscription is administered by an app store or other third-party billing provider, you may need to cancel through that provider.
 
